@@ -1,19 +1,10 @@
-# FitVision_AI
-Got it — here’s your **final polished README** with exercises listed cleanly (no “planned/implemented” labels):
-
----
-
 # FitVision AI
 
 FitVision AI is a real-time pose detection and exercise tracking web application that uses computer vision to analyze human movement and accurately count exercise repetitions. The system combines a FastAPI backend with MediaPipe and OpenCV, while the frontend streams webcam data via WebSockets for real-time feedback.
 
----
-
 ## Overview
 
 FitVision AI allows users to perform exercises while receiving instant feedback on posture and repetition count. It processes live video streams from the browser and applies pose estimation techniques to monitor body movements efficiently.
-
----
 
 ## System Architecture
 
@@ -38,8 +29,6 @@ FitVision AI allows users to perform exercises while receiving instant feedback 
   * Streaming frames to backend via WebSockets
   * Displaying repetition count, exercise stage, and feedback
 
----
-
 ## Features
 
 * Real-time pose detection using MediaPipe
@@ -49,8 +38,6 @@ FitVision AI allows users to perform exercises while receiving instant feedback 
 * Supports multiple exercises
 * Extensible architecture for adding new exercises
 * Real-time feedback on exercise posture
-
----
 
 ## Supported Exercises
 
@@ -63,15 +50,11 @@ FitVision AI allows users to perform exercises while receiving instant feedback 
 * Plank – Tracks body alignment and posture stability
 * Sit-Ups / Crunches – Tracks torso movement and core engagement
 
----
-
 ## Prerequisites
 
 * Python 3.8 or higher
 * Modern web browser (Chrome, Firefox, Edge, Safari)
 * Webcam access enabled
-
----
 
 ## Installation and Setup
 
@@ -81,8 +64,6 @@ FitVision AI allows users to perform exercises while receiving instant feedback 
 git clone https://github.com/your-username/fitvision-ai.git
 cd fitvision-ai
 ```
-
----
 
 ### 2. Backend Setup
 
@@ -128,8 +109,6 @@ Backend WebSocket endpoint:
 ws://localhost:8000/ws
 ```
 
----
-
 ### 3. Frontend Setup
 
 ```bash
@@ -148,8 +127,6 @@ Open in browser:
 http://localhost:5500
 ```
 
----
-
 ## Usage
 
 1. Open the application in your browser
@@ -161,8 +138,6 @@ http://localhost:5500
 7. View repetition count and current stage
 8. Click "Stop" when finished
 
----
-
 ## How It Works
 
 1. The webcam captures live video frames
@@ -172,8 +147,6 @@ http://localhost:5500
 5. Logic determines exercise stage and valid repetitions
 6. Results are sent back to the frontend
 
----
-
 ## Future Enhancements
 
 * Improve accuracy using advanced pose smoothing
@@ -181,8 +154,6 @@ http://localhost:5500
 * Store workout history and analytics
 * Add user authentication and profiles
 * Mobile and responsive UI improvements
-
----
 
 ## Project Structure
 
@@ -199,8 +170,6 @@ FitVision AI/
     └── style.css
 ```
 
----
-
 ## Technologies Used
 
 * FastAPI
@@ -208,18 +177,6 @@ FitVision AI/
 * OpenCV
 * NumPy
 * WebSockets
-
----
-
-## Contribution
-
-Contributions are welcome. You can fork the repository, create a new branch, and submit a pull request.
-
----
-
-## License
-
-This project is open-source and available under the MIT License.
 
 ---
 

@@ -178,9 +178,4 @@ FitVision AI/
 * NumPy
 * WebSockets
 
----
 
-If you want, I can next:
-
-* make this **ATS-ready for resume (very important for placements)**
-* or create **GitHub repo description + tags + cover image** for better reach
